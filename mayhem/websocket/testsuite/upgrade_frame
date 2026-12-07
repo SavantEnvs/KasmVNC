@@ -1,0 +1,10 @@
+GET /websockify HTTP/1.1
+Host: localhost
+Origin: http://localhost
+Upgrade: websocket
+Connection: Upgrade
+Sec-WebSocket-Key: dGhlIHNhbXBsZSBub25jZQ==
+Sec-WebSocket-Version: 13
+Sec-WebSocket-Protocol: binary
+
+‚ŒSDA$120*12;

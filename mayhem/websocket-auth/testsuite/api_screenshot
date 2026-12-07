@@ -1,0 +1,4 @@
+GET /api/get_screenshot?width=100&height=50&quality=7&deduplicate=false HTTP/1.1
+Host: localhost
+Authorization: Basic b3duZXI6cGFzcw==
+

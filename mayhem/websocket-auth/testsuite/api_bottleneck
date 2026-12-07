@@ -1,0 +1,4 @@
+GET /api/get_bottleneck_stats HTTP/1.1
+Host: localhost
+Authorization: Basic b3duZXI6cGFzcw==
+

@@ -1,0 +1,9 @@
+project: savantenvs/KasmVNC
+target: turnconfig
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/turnconfig/testsuite
+cmds:
+  - cmd: /mayhem/turnconfig
+    libfuzzer: true
+    timeout: 5

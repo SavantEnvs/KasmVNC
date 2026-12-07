@@ -1,0 +1,7 @@
+POST /api/create_user HTTP/1.1
+Host: localhost
+Authorization: Basic b3duZXI6cGFzcw==
+Content-Type: application/json
+Content-Length: 73
+
+[{"user":"carol","password":"pw","read":true,"write":true,"owner":false}]

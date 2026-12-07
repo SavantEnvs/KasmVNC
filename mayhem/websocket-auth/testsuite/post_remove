@@ -1,0 +1,7 @@
+POST /api/remove_user HTTP/1.1
+Host: localhost
+Authorization: Basic b3duZXI6cGFzcw==
+Content-Type: application/json
+Content-Length: 17
+
+[{"user":"user"}]

@@ -1,0 +1,10 @@
+project: savantenvs/KasmVNC
+target: websocket-auth
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/websocket-auth/testsuite
+cmds:
+  - cmd: /mayhem/websocket-auth
+    libfuzzer: true
+    timeout: 5
+    dictionary: /mayhem/mayhem/websocket-auth/websocket-auth.dict

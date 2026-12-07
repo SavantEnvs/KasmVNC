@@ -1,0 +1,9 @@
+project: savantenvs/KasmVNC
+target: webrtc-policy
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/webrtc-policy/testsuite
+cmds:
+  - cmd: /mayhem/webrtc-policy
+    libfuzzer: true
+    timeout: 5

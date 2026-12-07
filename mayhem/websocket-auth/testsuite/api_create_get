@@ -1,0 +1,4 @@
+GET /api/create_user?name=bob%20x&password=pw&read=true&write=false&owner=false HTTP/1.1
+Host: localhost
+Authorization: Basic b3duZXI6cGFzcw==
+
